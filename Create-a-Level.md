@@ -2,12 +2,12 @@ Persona: [Gamer Grace](Gamer-Grace)
 
 ## First Visit (Activation)
 On the first visit Gamer Grace:
-* Sees an empty scape with a grid
+* Sees an empty 3Scape with a grid
 * A side control panel slides in and out to indicate that it is there and can open/close
 * A message appears over the empty scape inviting Gamer Grace: "Let's create something new here. [Want Help?] [Let Me Play]"
 
 ### Want Help
-* "Ok! This is your 3Scape where you can unlock your imagination by placing and animating 3D models and assign simple rules."
+* "Ok! This is your 3Scape where you can unlock your imagination by placing and animating 3D models and assigning simple rules."
 * "To load a model click anywhere in your 3Scape and then click a model in the Models list. Try it now."
 * "To animate the model, click it in your 3Scape and then click an animation from the Animations list. Try it now."
 * "You can copy and paste anything."...
