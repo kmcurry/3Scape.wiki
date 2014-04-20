@@ -1,4 +1,4 @@
-This is the homepage for the scenario: Create a Level
+Persona: [Gamer Grace](Gamer-Grace)
 
 ## First Visit (Activation)
 On the first visit Gamer Grace:
