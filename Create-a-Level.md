@@ -15,7 +15,7 @@ On the first visit Gamer Grace:
 ### Let Me Play
 * "Ok! Let's Go! If you decide you need help you can get it here." (Arrow points to Help link)
 
-## Subsequent Visit (Retention)
+## Subsequent Visits (Retention)
 
 ## All Visits
 * The control panel has thumbnails of demo/saved scapes
