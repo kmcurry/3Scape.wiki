@@ -12,7 +12,8 @@
     * Slide1.xml
     * Slide2.xml
     * ...
-  * scripts/
+  * js/
     * ? (might not need this per-project)
   * default.htm
-  * style.css
+  * css/
+    * style.css
