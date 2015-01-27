@@ -10,10 +10,10 @@ One who 3Scapes, aka, ‘3Scaper’
 * `public` - is the user public or private?
 * `scapes [ ]` - all the scapes by this creator
 * `social_media [ ]` - links to the creators other places online
-  * `facebook : (url)`
-  * `googleplus : (url)`
-  * `linkedin : (url)`
-  * `pinterest : (url)`
-  * `tumblr : (url)`
+  * `facebook : *url*`
+  * `googleplus : *url*`
+  * `linkedin : *url*`
+  * `pinterest : *url*`
+  * `tumblr : *url*`
   * twitter
-  * [other]
+  * *other*
