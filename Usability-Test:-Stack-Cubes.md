@@ -5,3 +5,5 @@
 5. Click Ctl+V to Paste
 6. Repeat steps 4 and 5 until you stack 8 cubes
 
+To reach 8 cubes you may need to Zoom Out.
+
